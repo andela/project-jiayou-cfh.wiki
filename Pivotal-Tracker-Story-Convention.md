@@ -1,11 +1,11 @@
+###  Pivotal Tracker Story Format
 ```
-# Pivotal Tracker Story Format
-
 Based on the story type, different formats have been outlined.
 ```
 
-# Feature Story
+###  Feature Story
 
+```
 This should contain the following information
 
 Title: (one line describing the story)
@@ -24,11 +24,14 @@ When  <event>
 Then  <outcome>  
   And <another outcome>...
 
-# Branch name  
+```
+
+### Branch name  
+```
 Adhere to the branch naming convention for Project-jiayou-cfh outlined in the wiki
-
-# Example:
-
+```
+### Example:
+```
 Story Title: As a Taskee I should be able to grant the Tasker access for offline communication  
 
 As a Taskee
@@ -44,17 +47,18 @@ Then I should see a link where I can decide to share or decide not to share my c
 
 Scenario 2:  
 Where necessary, the story should provide more scenarios that cover other edge cases.
-
-# Branch Name
+```
+### Branch Name
+```
 feature/granting-offline-communication-123048761
 Note: Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
-
-# Bug Story
-
+```
+### Bug Story
 This should contain the following information:
-
+```
 Title  
-A short description of the bug.`
+A short description of the bug.
+
 
 Description  
 What is currently happening? What should be happening?
@@ -67,10 +71,11 @@ Include screenshots and other assets to help explain/show the bug.
 
 Branch name  
 Adhere to the branch naming convention for Project-jiayou-cfh outlined in the wiki.
-# Example:
+```
+### Example:
 
 Title: Unwanted spaces should not appear between tasks.
-
+```
 Issue
 The number of tasks showing per row is inconsistent.
 
@@ -86,11 +91,12 @@ Attach a screenshot of the error caused by the bug if applicable.
 
 Branch Name
 bug/task-css-error-121944512
+```
 
-#Chore Story
+### Chore Story
 
 This should include the following information
-
+```
 Title   
 A short description of what needs to be done.
 
@@ -105,8 +111,9 @@ These should include conditions that must be met for the chore to be accepted.
 
 Branch name(If applicable) 
 Adhere to the branch naming convention for Project Ginsan outlined in the wiki.
-Example:
-
+```
+### Example:
+```
 Title  
 Add a Pivotal Tracker Story Convention page to the project wiki
 
@@ -119,3 +126,4 @@ Resources
 
 Acceptance Criteria
 1. A wiki page on Github that contains the comprehensive guide to creating Pivotal Tracker Stories
+```
