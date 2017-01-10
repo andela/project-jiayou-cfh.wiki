@@ -1,7 +1,8 @@
-
+```
 # Pivotal Tracker Story Format
 
 Based on the story type, different formats have been outlined.
+```
 
 # Feature Story
 
