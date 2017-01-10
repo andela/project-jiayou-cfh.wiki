@@ -8,7 +8,7 @@ Please use "Finishes" for stories, "Fixes" for bugs, and "Delivers" to deliver a
 
 Example:
 
-  git commit -m "do the awesome [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]"
+ ``` git commit -m "do the awesome [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]"```
 Commit messages should be descriptive and written in imperative phrasing.
 
 Imagine that your commit message is prefixed by "If applied this commit will"
@@ -17,4 +17,4 @@ Example
 
 "If applied this commit will"
 
- git commit -m "add user signup functionality [Finishes #4398834]"
+ ```git commit -m "add user signup functionality [Finishes #4398834]"```
