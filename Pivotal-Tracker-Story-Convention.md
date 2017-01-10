@@ -73,9 +73,9 @@ Branch name
 Adhere to the branch naming convention for Project-jiayou-cfh outlined in the wiki.
 ```
 ### Example:
-
-Title: Unwanted spaces should not appear between tasks.
 ```
+Title: Unwanted spaces should not appear between tasks.
+
 Issue
 The number of tasks showing per row is inconsistent.
 
