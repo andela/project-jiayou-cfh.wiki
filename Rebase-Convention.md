@@ -46,14 +46,3 @@ git rebase origin/develop
 git push origin branchname
 ```
 
-### To Merge with development file
-
-Finished features may be merged into the development branch to definitely add them to the upcoming release:
-```
-git checkout development
-
-git merge --no-ff branchname
-
-git push origin develop
-```
-
