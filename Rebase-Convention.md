@@ -1,7 +1,7 @@
 ### Main Branches
 These branches have an infinite lifetime:
 * master
-* develop
+* development
 * staging
 
 We consider **origin/master** to be the main branch where the source code of HEAD always reflects a production-ready state.
@@ -10,7 +10,7 @@ We consider **origin/staging** to be the main branch where the source code of HE
 
 When the source code in the **staging** branch reaches a stable point and is ready to be released, all of the changes should be merged into master and then tagged with a release number.
 
-We consider **origin/develop** to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes
+We consider **origin/development** to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes
 
 ### Follow the following steps for rebasing 
 1. First, and while in your develop branch (git checkout develop), pull in the most recent changes to update your local develop:
@@ -37,8 +37,8 @@ CSS bug fixed [Finishes #109683950]
 
 4. Rebase frequently to incorporate upstream changes. This is to prevent your branch from diverging significantly:
 ```
-git fetch origin develop
-git rebase origin/develop
+git fetch origin development
+git rebase origin/development
 ```
 
 5. Finally, push your changes to the feature branch:
