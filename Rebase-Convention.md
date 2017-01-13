@@ -15,7 +15,7 @@ We consider **origin/development** to be the main branch where the source code o
 ### Follow the following steps for rebasing 
 1. First, and while in your develop branch (git checkout develop), pull in the most recent changes to update your local develop:
 ```
-git pull origin develop
+git pull origin development
 ```
 2. Check out a feature branch
 ```
